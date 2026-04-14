@@ -1,0 +1,21 @@
+<Project>
+  <PropertyGroup>
+    <Authors>CEC102.NET Contributors</Authors>
+    <Copyright>Copyright © 2024 CEC102.NET Contributors</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/your-org/CEC102.NET</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/your-org/CEC102.NET</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>EV;charging;CEC102;T-CEC-102;protocol;互联互通</PackageTags>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- 抑制未注释 public 成员的警告（Models 字段众多） -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+</Project>

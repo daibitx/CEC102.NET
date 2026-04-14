@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- 示例项目不打包 -->
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CEC102.Core\CEC102.Core.csproj" />
+    <ProjectReference Include="..\..\src\CEC102.Hosting\CEC102.Hosting.csproj" />
+  </ItemGroup>
+
+</Project>

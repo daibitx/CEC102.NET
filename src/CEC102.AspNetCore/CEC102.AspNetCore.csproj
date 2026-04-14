@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>CEC102.AspNetCore</PackageId>
+    <Description>将 T/CEC 102-2016 协议服务端端点集成到现有 ASP.NET Core 应用。提供 AddCec102() / MapCec102() 扩展方法，支持 IP 白名单过滤、Scoped DI Handler 注入。</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CEC102.Core\CEC102.Core.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>CEC102.Hosting</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+</Project>

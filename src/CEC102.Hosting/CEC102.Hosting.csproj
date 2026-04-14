@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>CEC102.Hosting</PackageId>
+    <Description>为 T/CEC 102-2016 协议提供独立的内嵌 Kestrel HTTP 服务器，无需 ASP.NET 宿主，适用于 DLL 插件、控制台程序、WinForms/WPF 等场景。</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\CEC102.AspNetCore\CEC102.AspNetCore.csproj" />
+  </ItemGroup>
+
+</Project>

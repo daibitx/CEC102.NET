@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>CEC102.Core</PackageId>
+    <Description>T/CEC 102-2016 电动汽车充换电互联互通协议核心库：模型定义、AES-128-CBC 加解密、HMAC-MD5 签名、客户端（主动调用对方9个接口）、服务端 Handler 接口（接收7类回调通知）。零 ASP.NET 依赖，适用于任何 .NET 7+ 项目。</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="*" />
+  </ItemGroup>
+
+</Project>

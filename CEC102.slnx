@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/CEC102.Core/CEC102.Core.csproj" />
+  <Project Path="src/CEC102.AspNetCore/CEC102.AspNetCore.csproj" />
+  <Project Path="src/CEC102.Hosting/CEC102.Hosting.csproj" />
+  <Project Path="samples/ConsoleDemo/ConsoleDemo.csproj" />
+</Solution>
