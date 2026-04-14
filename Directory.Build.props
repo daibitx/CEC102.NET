@@ -1,10 +1,10 @@
 <Project>
   <PropertyGroup>
-    <Authors>CEC102.NET Contributors</Authors>
-    <Copyright>Copyright © 2024 CEC102.NET Contributors</Copyright>
+    <Authors>daibitx</Authors>
+    <Copyright>Copyright © 2024 daibitx</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/your-org/CEC102.NET</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/your-org/CEC102.NET</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/daibitx/CEC102.NET</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/daibitx/CEC102.NET</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageTags>EV;charging;CEC102;T-CEC-102;protocol;互联互通</PackageTags>
