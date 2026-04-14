@@ -10,22 +10,6 @@
 
 ---
 
-## 项目结构
-
-```
-CEC102.NET/
-├── src/
-│   ├── CEC102.Core/          # 零依赖核心库（模型 + 加解密 + 签名 + 客户端 + Handler接口）
-│   ├── CEC102.AspNetCore/    # 集成到现有 ASP.NET Core 应用
-│   └── CEC102.Hosting/       # 独立内嵌 Kestrel 服务器（适用于 DLL / 插件 / 桌面程序）
-├── samples/
-│   └── ConsoleDemo/          # 完整使用示例（服务端 + 客户端）
-├── Directory.Build.props
-├── LICENSE
-└── README.md
-```
-
----
 
 ## 快速开始
 
